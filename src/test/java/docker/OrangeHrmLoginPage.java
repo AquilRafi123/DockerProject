@@ -20,6 +20,8 @@ public class OrangeHrmLoginPage {
 		driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
 		System.out.println("Title of the page: " +driver.getTitle());
 		driver.quit();
+		
+		// to add further test cases for the login page here 
 	}
 
 }
