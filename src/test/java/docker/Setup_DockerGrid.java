@@ -21,10 +21,10 @@ public class Setup_DockerGrid {
 		Runtime.getRuntime().exec("cmd /c start stop_dockergrid.bat");
 		Thread.sleep(15000);
 		
-		Runtime.getRuntime().exec("taskkill /f /im cmd.exe"); // closes all command prompt
+//		Runtime.getRuntime().exec("taskkill /f /im cmd.exe"); // closes all command prompt
 //		using the following instead of above to avoid that build failure  after test execution even Pavan sir was facing this issue 
-//		 Runtime.getRuntime().exec("cmd /c docker-compose down");
-//		 System.out.println("🛑 Docker Grid stopped successfully!");
+		 Runtime.getRuntime().exec("cmd /c docker-compose down");
+		 System.out.println("🛑 Docker Grid stopped successfully!");
 	}
 	
 }
